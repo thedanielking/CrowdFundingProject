@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root{
+    --clr--primary--100: hsl(176, 50%, 47%);
+    --clr--primary--200: hsl(176, 72%, 28%);
+    --clr--black--100: hsl(0, 0%, 0%);
+    --clr--neutral--100: hsl(0, 0%, 48%);
+    --clr--neutral--200: rgb(240, 240, 240);
+}
+
+
+body{
+    font-size: 16px;
+    background-color: rgb(250, 250, 250); 
+}
+
+
+.navBackground{
+    background-image: url(./image-hero-mobile.jpg);
+    background-size: cover;
+}
+
+/* .progress {
+  margin-bottom: 4rem;
+  display: grid;
+  justify-content: space-between;
+  gap: 1.2rem;
+  grid-template-columns: auto auto;
+  font-size: 1.8rem;
+  color: red;
+} */
+
+progress {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 12px;
+  grid-column: 1 / -1;
+}
+
+::-webkit-progress-bar {
+  background-color: var(--clr--neutral--200);
+  border-radius: 100px;
+}
+::-webkit-progress-value {
+  background-color: var(--clr--primary--100);
+  border-radius: 100px;
+}
+
+
+
+
+
+
+
+
+
+@media (min-width: 650px){
+  .navBackground{
+    background-image: url(./image-hero-desktop.jpg);
+}
+}
+
+
+
+
+
+
+
+
+
+
